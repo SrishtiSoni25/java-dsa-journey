@@ -253,6 +253,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0387-first-unique-character-in-a-string](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0442-find-all-duplicates-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
+| [0496-next-greater-element-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0771-jewels-and-stones](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0771-jewels-and-stones/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
@@ -325,6 +326,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0486-predict-the-winner/) | Medium |
 | [0493-reverse-pairs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0493-reverse-pairs/) | Hard |
+| [0496-next-greater-element-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0561-array-partition](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0561-array-partition/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -433,6 +435,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0150-evaluate-reverse-polish-notation](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0155-min-stack/) | Medium |
 | [0234-palindrome-linked-list](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0496-next-greater-element-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0735-asteroid-collision](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [0853-car-fleet](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0853-car-fleet/) | Medium |
@@ -671,5 +674,6 @@ Every solved problem represents one step toward becoming a better software engin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0042-trapping-rain-water/) | Hard |
+| [0496-next-greater-element-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0853-car-fleet](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0853-car-fleet/) | Medium |
 <!---LeetCode Topics End-->
