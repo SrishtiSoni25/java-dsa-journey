@@ -1,43 +1,27 @@
-import java.util.Stack;
-
-class MinStack {
-
-    private Stack<Integer> stack;
-    private int min;
-
-    public MinStack() {
-        stack = new Stack<>();
-        min = Integer.MAX_VALUE;
+class MinStack{
+    Stack<Integer>st;
+    Stack<Integer>minst;
+    public MinStack(){
+        st=new Stack<>();
+        minst=new Stack<>();
     }
-
-    public void push(int x) {
-        if (x <= min) {
-            stack.push(min);
-            min = x;
-        }
-        stack.push(x);
-    }
-
-    public void pop() {
-        if (stack.pop() == min) {
-            min = stack.pop();
+    public void push(int val){
+        st.push(val);
+        if(minst.isEmpty()|| val<=minst.peek()){
+            minst.push(val);
         }
     }
-
-    public int top() {
-        return stack.peek();
+    public void pop(){
+        if(st.peek().equals(minst.peek())){
+            minst.pop();
+        }
+        st.pop();
     }
-
-    public int getMin() {
-        return min;
+    public int top(){
+        return st.peek();
     }
+    public int getMin(){
+        return minst.peek();
+    }
+    
 }
-
-/**
- * Your MinStack object will be instantiated and called as such:
- * MinStack obj = new MinStack();
- * obj.push(x);
- * obj.pop();
- * int param_3 = obj.top();
- * int param_4 = obj.getMin();
- */
