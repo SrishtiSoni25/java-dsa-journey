@@ -343,6 +343,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2256-minimum-average-difference](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2256-minimum-average-difference/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -464,6 +465,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0238-product-of-array-except-self](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [2256-minimum-average-difference](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3904-smallest-stable-index-ii/) | Medium |
