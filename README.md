@@ -334,6 +334,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0643-maximum-average-subarray-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0665-non-decreasing-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0665-non-decreasing-array/) | Medium |
 | [0735-asteroid-collision](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0735-asteroid-collision/) | Medium |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0853-car-fleet](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0853-car-fleet/) | Medium |
 | [0860-lemonade-change](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0860-lemonade-change/) | Easy |
 | [1394-find-lucky-integer-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
@@ -557,6 +558,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0493-reverse-pairs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0493-reverse-pairs/) | Hard |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
