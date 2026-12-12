@@ -260,6 +260,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [1394-find-lucky-integer-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1394-find-lucky-integer-in-an-array/) | Easy |
 | [1636-sort-array-by-increasing-frequency](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1636-sort-array-by-increasing-frequency/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2351-first-letter-to-appear-twice](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
@@ -345,6 +346,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2256-minimum-average-difference](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2706-buy-two-chocolates/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -548,6 +550,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0735-asteroid-collision](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0735-asteroid-collision/) | Medium |
 | [0844-backspace-string-compare](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0844-backspace-string-compare/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3069-distribute-elements-into-two-arrays-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3498-reverse-degree-of-a-string/) | Easy |
