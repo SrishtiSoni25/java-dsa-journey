@@ -178,6 +178,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [3411-maximum-subarray-with-equal-products](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3870-count-commas-in-range](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3871-count-commas-in-range-ii/) | Medium |
@@ -239,6 +240,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [2706-buy-two-chocolates](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3014-minimum-number-of-pushes-to-type-word-i/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -289,6 +291,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [2706-buy-two-chocolates](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2706-buy-two-chocolates/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3731-find-missing-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -359,6 +362,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3718-smallest-missing-multiple-of-k](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3718-smallest-missing-multiple-of-k/) | Easy |
 | [3731-find-missing-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3731-find-missing-elements/) | Easy |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3903-smallest-stable-index-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3903-smallest-stable-index-i/) | Easy |
