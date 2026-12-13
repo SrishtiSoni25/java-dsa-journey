@@ -215,6 +215,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2351-first-letter-to-appear-twice/) | Easy |
