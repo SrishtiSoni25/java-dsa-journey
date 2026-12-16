@@ -232,6 +232,7 @@ Every solved problem represents one step toward becoming a better software engin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0011-container-with-most-water/) | Medium |
+| [0055-jump-game](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0561-array-partition/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0680-valid-palindrome-ii/) | Easy |
@@ -317,6 +318,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0036-valid-sudoku](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0036-valid-sudoku/) | Medium |
 | [0042-trapping-rain-water](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0042-trapping-rain-water/) | Hard |
 | [0049-group-anagrams](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0049-group-anagrams/) | Medium |
+| [0055-jump-game](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0055-jump-game/) | Medium |
 | [0075-sort-colors](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0075-sort-colors/) | Medium |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0080-remove-duplicates-from-sorted-array-ii/) | Medium |
 | [0084-largest-rectangle-in-histogram](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
@@ -378,6 +380,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0022-generate-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0042-trapping-rain-water](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0042-trapping-rain-water/) | Hard |
+| [0055-jump-game](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0055-jump-game/) | Medium |
 | [0062-unique-paths](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0062-unique-paths/) | Medium |
 | [0486-predict-the-winner](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0486-predict-the-winner/) | Medium |
 | [0647-palindromic-substrings](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0647-palindromic-substrings/) | Medium |
