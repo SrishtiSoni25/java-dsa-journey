@@ -235,6 +235,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0055-jump-game](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0055-jump-game/) | Medium |
 | [0455-assign-cookies](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0455-assign-cookies/) | Easy |
 | [0561-array-partition](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0561-array-partition/) | Easy |
+| [0605-can-place-flowers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0605-can-place-flowers/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0860-lemonade-change](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0860-lemonade-change/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
@@ -341,6 +342,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0496-next-greater-element-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0561-array-partition](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0561-array-partition/) | Easy |
+| [0605-can-place-flowers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0605-can-place-flowers/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0665-non-decreasing-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0665-non-decreasing-array/) | Medium |
 | [0735-asteroid-collision](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0735-asteroid-collision/) | Medium |
