@@ -160,6 +160,7 @@ Every solved problem represents one step toward becoming a better software engin
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0013-roman-to-integer](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0062-unique-paths](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0062-unique-paths/) | Medium |
 | [0089-gray-code](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0089-gray-code/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
@@ -188,6 +189,7 @@ Every solved problem represents one step toward becoming a better software engin
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0013-roman-to-integer](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0032-longest-valid-parentheses/) | Hard |
@@ -247,6 +249,7 @@ Every solved problem represents one step toward becoming a better software engin
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0013-roman-to-integer](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0013-roman-to-integer/) | Easy |
 | [0036-valid-sudoku](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0036-valid-sudoku/) | Medium |
 | [0049-group-anagrams](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0049-group-anagrams/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0128-longest-consecutive-sequence/) | Medium |
