@@ -164,6 +164,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0062-unique-paths](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0062-unique-paths/) | Medium |
 | [0089-gray-code](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0089-gray-code/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0231-power-of-two](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -395,6 +396,7 @@ Every solved problem represents one step toward becoming a better software engin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0206-reverse-linked-list](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0206-reverse-linked-list/) | Easy |
+| [0231-power-of-two](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0342-power-of-four](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0342-power-of-four/) | Easy |
 | [0486-predict-the-winner](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0486-predict-the-winner/) | Medium |
@@ -545,6 +547,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0136-single-number](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0191-number-of-1-bits/) | Easy |
+| [0231-power-of-two](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0371-sum-of-two-integers/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
