@@ -165,6 +165,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0089-gray-code](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0089-gray-code/) | Medium |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0231-power-of-two](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0231-power-of-two/) | Easy |
+| [0319-bulb-switcher](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0319-bulb-switcher/) | Medium |
 | [0342-power-of-four](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0371-sum-of-two-integers/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -725,4 +726,8 @@ Every solved problem represents one step toward becoming a better software engin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
