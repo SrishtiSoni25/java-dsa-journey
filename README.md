@@ -171,6 +171,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0486-predict-the-winner](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0486-predict-the-winner/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0728-self-dividing-numbers/) | Easy |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [1406-stone-game-iii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1406-stone-game-iii/) | Hard |
@@ -528,6 +529,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0144-binary-tree-preorder-traversal](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0145-binary-tree-postorder-traversal](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0547-number-of-provinces](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -535,6 +537,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0104-maximum-depth-of-binary-tree](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0547-number-of-provinces/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0672-bulb-switcher-ii/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -559,6 +562,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0231-power-of-two](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0231-power-of-two/) | Easy |
 | [0342-power-of-four](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0342-power-of-four/) | Easy |
 | [0371-sum-of-two-integers](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0371-sum-of-two-integers/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1342-number-of-steps-to-reduce-a-number-to-zero/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 ## Database
