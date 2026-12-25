@@ -369,6 +369,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2656-maximum-sum-with-exactly-k-elements/) | Easy |
@@ -483,6 +484,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [1472-design-browser-history](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1472-design-browser-history/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2390-removing-stars-from-a-string](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -731,6 +733,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0084-largest-rectangle-in-histogram](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0496-next-greater-element-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0496-next-greater-element-i/) | Easy |
 | [0853-car-fleet](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0853-car-fleet/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
