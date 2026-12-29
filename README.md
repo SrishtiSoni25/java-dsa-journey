@@ -188,6 +188,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [3871-count-commas-in-range-ii](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3875-construct-uniform-parity-array-i](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3894-traffic-signal-color/) | Easy |
+| [3959-check-good-integer](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3959-check-good-integer/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -597,6 +598,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [3498-reverse-degree-of-a-string](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3894-traffic-signal-color/) | Easy |
+| [3959-check-good-integer](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/3959-check-good-integer/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
