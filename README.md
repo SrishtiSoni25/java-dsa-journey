@@ -619,6 +619,7 @@ Every solved problem represents one step toward becoming a better software engin
 | [0035-search-insert-position](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0035-search-insert-position/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0278-first-bad-version](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0278-first-bad-version/) | Easy |
 | [0493-reverse-pairs](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0493-reverse-pairs/) | Hard |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 ## Doubly-Linked List
@@ -769,4 +770,8 @@ Every solved problem represents one step toward becoming a better software engin
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0319-bulb-switcher/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/SrishtiSoni25/java-dsa-journey/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
